@@ -1,0 +1,1100 @@
+{
+ "_help": "Edit this file to change photos and texts. photos: file in photos/ and thumbs/, cat = automotive | events | people | bts, size = wide | tall | empty. Fields ending in _hr are the Croatian versions.",
+ "featured": [
+  {
+   "file": "rb-m4-stands.jpg",
+   "title": "Red Bull Showrun",
+   "tag": "Accredited media · Zagreb 2026",
+   "tag_hr": "Akreditirani medij · Zagreb 2026"
+  },
+  {
+   "file": "car-gate.jpg",
+   "title": "White on red",
+   "tag": "Night session · Zagreb",
+   "tag_hr": "Noćno snimanje · Zagreb"
+  },
+  {
+   "file": "live-cross-beams.jpg",
+   "title": "Live on stage",
+   "tag": "Concert · 2024",
+   "tag_hr": "Koncert · 2024"
+  },
+  {
+   "file": "audi-gondolas.jpg",
+   "title": "Red A3, autumn",
+   "tag": "Client shoot",
+   "tag_hr": "Snimanje za klijenta"
+  },
+  {
+   "file": "meet-gt3-rear.jpg",
+   "title": "The Elite Meet",
+   "tag": "Car meet",
+   "tag_hr": "Car meet"
+  },
+  {
+   "file": "fire-jacket-back.jpg",
+   "title": "Firefighters",
+   "tag": "Documentary · Zagreb",
+   "tag_hr": "Dokumentarac · Zagreb"
+  }
+ ],
+ "series": [
+  {
+   "cover": "car-garage.jpg",
+   "tag": "Automotive",
+   "title": "Zagreb after dark",
+   "text": "A white BMW 3 Series, an empty garage and a street gate at night. Light on the bodywork, nothing else.",
+   "filter": "automotive",
+   "tag_hr": "Automotive",
+   "text_hr": "Bijeli BMW serije 3, prazna garaža i kovana ograda noću. Svjetlo na karoseriji i ništa više."
+  },
+  {
+   "cover": "audi-gondolas.jpg",
+   "tag": "Client shoot",
+   "title": "Red A3, autumn",
+   "text": "A client session with a red Audi A3: forest roads under the cable car, a rooftop at sunset and a concrete garage.",
+   "filter": "automotive",
+   "tag_hr": "Snimanje za klijenta",
+   "text_hr": "Snimanje crvenog Audija A3: šumske ceste ispod žičare, krov parkirališta na zalasku i betonska garaža."
+  },
+  {
+   "cover": "amg-rear.jpg",
+   "tag": "Automotive",
+   "title": "Yellow AMG SL 63",
+   "text": "A Mercedes-AMG SL 63 on Zagreb streets at night: taillights, calipers and a glowing cockpit.",
+   "filter": "automotive",
+   "tag_hr": "Automotive",
+   "text_hr": "Mercedes-AMG SL 63 noću na ulicama Zagreba: stražnja svjetla, kočnice i osvijetljena unutrašnjost."
+  },
+  {
+   "cover": "meet-gt3-rear.jpg",
+   "tag": "Car meet",
+   "title": "The Elite Meet",
+   "text": "A daylight car meet: a green GT3 on gold wheels, a BMW 1M, an RX-7, a Manta and a tiger-painted door.",
+   "filter": "automotive",
+   "tag_hr": "Car meet",
+   "text_hr": "Dnevni car meet: zelena GT3 na zlatnim felgama, BMW 1M, RX-7, Manta i vrata s tigrom."
+  },
+  {
+   "cover": "rb-m4-stands.jpg",
+   "tag": "Accredited media",
+   "title": "Red Bull Showrun Zagreb",
+   "text": "September 2026: drift cars, an F1 car and a Rimac on Zagreb streets, shot from the barriers for Red Bull.",
+   "filter": "events",
+   "tag_hr": "Akreditirani medij",
+   "text_hr": "Rujan 2026: drift auti, F1 bolid i Rimac na ulicama Zagreba, snimljeno uz ogradu za Red Bull."
+  },
+  {
+   "cover": "live-cross-beams.jpg",
+   "tag": "Concert",
+   "title": "Live on stage",
+   "text": "A hip-hop night in October 2024: moving heads, haze, a saxophone solo and a single spotlight on the piano.",
+   "filter": "events",
+   "tag_hr": "Koncert",
+   "text_hr": "Hip-hop večer, listopad 2024: pokretna svjetla, dim, solo na saksofonu i jedan reflektor na klaviru."
+  },
+  {
+   "cover": "rhfs-glitch.jpg",
+   "tag": "Festival",
+   "title": "56th Review of Croatian Film",
+   "text": "Event photographer for the Croatian Film Association, Ogulin, November 2024. Screenings, Q&As and the awards night.",
+   "filter": "events",
+   "tag_hr": "Festival",
+   "text_hr": "Fotografkinja Hrvatskog filmskog saveza, Ogulin, studeni 2024. Projekcije, razgovori i dodjela nagrada."
+  },
+  {
+   "cover": "folk-kolo.jpg",
+   "tag": "Event",
+   "title": "Folklore festival",
+   "text": "Kolo, tamburica and hand-stitched costumes, from backstage to the last bow.",
+   "filter": "events",
+   "tag_hr": "Event",
+   "text_hr": "Kolo, tamburica i ručno vezene nošnje, od backstagea do zadnjeg naklona."
+  },
+  {
+   "cover": "car-headlight.jpg",
+   "tag": "Automotive",
+   "title": "Light lines",
+   "text": "Headlights, taillights and the reflections they leave on wet concrete.",
+   "filter": "automotive",
+   "tag_hr": "Automotive",
+   "text_hr": "Farovi, stražnja svjetla i odsjaji koje ostavljaju na mokrom betonu."
+  },
+  {
+   "cover": "fire-crew.jpg",
+   "tag": "Documentary",
+   "title": "Firefighters of Zagreb",
+   "text": "A documentary series with Vatrogasna postrojba Zagreb: the crew, the gear and the drills behind every call.",
+   "filter": "people",
+   "tag_hr": "Dokumentarac",
+   "text_hr": "Dokumentarna serija s Vatrogasnom postrojbom Zagreb: ekipa, oprema i vježbe iza svake intervencije."
+  },
+  {
+   "cover": "bts-boom-scene.jpg",
+   "tag": "Film set",
+   "title": "I nebo i noć su tvoje",
+   "text": "Behind the scenes of the Kino klub Ogulin short film, July 2026: corn fields at golden hour, boom poles and long days on set.",
+   "filter": "bts",
+   "tag_hr": "Filmski set",
+   "text_hr": "Iza kamere kratkog filma Kino kluba Ogulin, srpanj 2026: kukuruzišta na zlatnom satu, boom mikrofoni i dugi dani na setu."
+  },
+  {
+   "cover": "folk-duo.jpg",
+   "tag": "Event",
+   "title": "Faces of the festival",
+   "text": "Red lips, braided crowns and the minute before they walk on stage.",
+   "filter": "events",
+   "tag_hr": "Event",
+   "text_hr": "Crvene usne, pletenice i minuta prije izlaska na pozornicu."
+  }
+ ],
+ "steps": [
+  {
+   "tab": "Location",
+   "kicker": "STEP 01 · LOCATION",
+   "title": "Pick the place first",
+   "img": "audi-gondolas.jpg",
+   "text": "Spiral garages, rooftop car parks, forest roads under the cable car. The place sets the mood before the car even arrives.",
+   "checks": [
+    "Scout the spot at the same hour as the shoot",
+    "Clean background, strong lines",
+    "A route with 3–6 locations per session"
+   ],
+   "tab_hr": "Lokacija",
+   "kicker_hr": "KORAK 01 · LOKACIJA",
+   "title_hr": "Prvo biram mjesto",
+   "text_hr": "Spiralne garaže, krovovi parkirališta, šumske ceste ispod žičare. Mjesto stvara atmosferu prije nego što auto uopće stigne.",
+   "checks_hr": [
+    "Obilazim lokaciju u isto doba dana kao snimanje",
+    "Čista pozadina, jake linije",
+    "Ruta s 3–6 lokacija po snimanju"
+   ]
+  },
+  {
+   "tab": "Light",
+   "kicker": "STEP 02 · LIGHT",
+   "title": "Wait for the light",
+   "img": "audi-taillight.jpg",
+   "text": "Blue hour, street lamps and taillights. I shoot when the paint starts reflecting the city around it.",
+   "checks": [
+    "Golden and blue hour",
+    "Reflections on the bodywork",
+    "Taillights on, engine running"
+   ],
+   "tab_hr": "Svjetlo",
+   "kicker_hr": "KORAK 02 · SVJETLO",
+   "title_hr": "Čekam svjetlo",
+   "text_hr": "Plavi sat, ulične lampe i stražnja svjetla. Snimam kad lak počne odražavati grad oko sebe.",
+   "checks_hr": [
+    "Zlatni i plavi sat",
+    "Odsjaji na karoseriji",
+    "Upaljena svjetla, motor radi"
+   ]
+  },
+  {
+   "tab": "Moment",
+   "kicker": "STEP 03 · MOMENT",
+   "title": "Catch the half-second",
+   "img": "rb-m4-387-crowd.jpg",
+   "text": "At events everything happens at once. I wait for the frame where the smoke, the car and the crowd line up.",
+   "checks": [
+    "Fast shutter for drifts and jumps",
+    "Shoot the crowd, not only the stage",
+    "Stay low, stay close to the barrier"
+   ],
+   "tab_hr": "Trenutak",
+   "kicker_hr": "KORAK 03 · TRENUTAK",
+   "title_hr": "Uhvatiti pola sekunde",
+   "text_hr": "Na eventima se sve događa odjednom. Čekam kadar u kojem se dim, auto i publika poslože.",
+   "checks_hr": [
+    "Kratka ekspozicija za drift i skokove",
+    "Snimam i publiku, ne samo pozornicu",
+    "Nisko i blizu ograde"
+   ]
+  },
+  {
+   "tab": "Edit",
+   "kicker": "STEP 04 · EDIT",
+   "title": "Keep it clean and dark",
+   "img": "audi-garage.jpg",
+   "text": "Lightroom, deep blacks and true colours. No fake effects, just the light that was already there.",
+   "checks": [
+    "Consistent look across a series",
+    "Delivered in 48 hours for events",
+    "Web and print exports"
+   ],
+   "tab_hr": "Obrada",
+   "kicker_hr": "KORAK 04 · OBRADA",
+   "title_hr": "Čisto i tamno",
+   "text_hr": "Lightroom, duboke crne i prave boje. Bez lažnih efekata, samo svjetlo koje je već bilo tamo.",
+   "checks_hr": [
+    "Ujednačen izgled kroz seriju",
+    "Isporuka za 48 sati za evente",
+    "Izvoz za web i tisak"
+   ]
+  }
+ ],
+ "photos": [
+  {
+   "file": "car-gate.jpg",
+   "title": "White on red",
+   "cat": "automotive",
+   "size": "wide"
+  },
+  {
+   "file": "audi-gondolas.jpg",
+   "title": "Red A3 under the gondolas",
+   "cat": "automotive",
+   "size": "wide"
+  },
+  {
+   "file": "audi-rear-gondolas.jpg",
+   "title": "Looking up",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "audi-autumn.jpg",
+   "title": "Autumn road",
+   "cat": "automotive"
+  },
+  {
+   "file": "audi-garage.jpg",
+   "title": "Red in concrete",
+   "cat": "automotive",
+   "size": "wide"
+  },
+  {
+   "file": "audi-blue-hour.jpg",
+   "title": "Blue hour",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "audi-owner.jpg",
+   "title": "Owner portrait",
+   "cat": "automotive"
+  },
+  {
+   "file": "audi-rooftop.jpg",
+   "title": "Rooftop at sunset",
+   "cat": "automotive"
+  },
+  {
+   "file": "audi-badge.jpg",
+   "title": "A3",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "audi-taillight.jpg",
+   "title": "Light signature",
+   "cat": "automotive"
+  },
+  {
+   "file": "audi-hill.jpg",
+   "title": "Green slope",
+   "cat": "automotive"
+  },
+  {
+   "file": "audi-wheel.jpg",
+   "title": "Behind the wheel",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "audi-rear-forest.jpg",
+   "title": "Into the trees",
+   "cat": "automotive"
+  },
+  {
+   "file": "audi-road-cable.jpg",
+   "title": "The bend",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "audi-front-forest.jpg",
+   "title": "Front on",
+   "cat": "automotive"
+  },
+  {
+   "file": "audi-sunset.jpg",
+   "title": "Last light",
+   "cat": "automotive"
+  },
+  {
+   "file": "amg-rear.jpg",
+   "title": "SL 63 at the lights",
+   "cat": "automotive",
+   "size": "wide"
+  },
+  {
+   "file": "amg-wheel.jpg",
+   "title": "Yellow calipers",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "amg-interior.jpg",
+   "title": "Cockpit glow",
+   "cat": "automotive"
+  },
+  {
+   "file": "amg-tail.jpg",
+   "title": "AMG taillight",
+   "cat": "automotive"
+  },
+  {
+   "file": "amg-spoiler.jpg",
+   "title": "Spoiler up",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "amg-headlight.jpg",
+   "title": "Yellow and chrome",
+   "cat": "automotive"
+  },
+  {
+   "file": "amg-badge.jpg",
+   "title": "V8 Biturbo",
+   "cat": "automotive"
+  },
+  {
+   "file": "meet-gt3-rear.jpg",
+   "title": "Green GT3, gold wheels",
+   "cat": "automotive",
+   "size": "wide"
+  },
+  {
+   "file": "meet-m4-rear.jpg",
+   "title": "M4 Competition",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "meet-tiger.jpg",
+   "title": "Tiger livery",
+   "cat": "automotive"
+  },
+  {
+   "file": "meet-m6.jpg",
+   "title": "Classic BMW in red",
+   "cat": "automotive"
+  },
+  {
+   "file": "meet-red-wheel.jpg",
+   "title": "Red wheels",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "meet-porsche-crest.jpg",
+   "title": "The crest",
+   "cat": "automotive"
+  },
+  {
+   "file": "meet-rx7.jpg",
+   "title": "RX-7",
+   "cat": "automotive"
+  },
+  {
+   "file": "meet-1m-engine.jpg",
+   "title": "Hood up",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "meet-civic.jpg",
+   "title": "EF9",
+   "cat": "automotive"
+  },
+  {
+   "file": "meet-m4.jpg",
+   "title": "Yellow M4",
+   "cat": "automotive"
+  },
+  {
+   "file": "meet-mustang-front.jpg",
+   "title": "Stripes",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "meet-manta.jpg",
+   "title": "Opel Manta",
+   "cat": "automotive"
+  },
+  {
+   "file": "meet-gt3-badge.jpg",
+   "title": "GT3 in the shade",
+   "cat": "automotive"
+  },
+  {
+   "file": "meet-r36.jpg",
+   "title": "R36",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "meet-evo.jpg",
+   "title": "Evo in blue",
+   "cat": "automotive"
+  },
+  {
+   "file": "meet-celica.jpg",
+   "title": "Doors up",
+   "cat": "automotive"
+  },
+  {
+   "file": "meet-splitter.jpg",
+   "title": "Red lines",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "meet-1m-front.jpg",
+   "title": "Green 1M",
+   "cat": "automotive"
+  },
+  {
+   "file": "meet-mustang-gt.jpg",
+   "title": "GT",
+   "cat": "automotive"
+  },
+  {
+   "file": "meet-m-rear.jpg",
+   "title": "M badge",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "rb-m4-stands.jpg",
+   "title": "Red Bull Showrun, full stands",
+   "cat": "events",
+   "size": "wide"
+  },
+  {
+   "file": "rb-f1.jpg",
+   "title": "F1 car in the city",
+   "cat": "events"
+  },
+  {
+   "file": "rb-mazda-tall.jpg",
+   "title": "Tyre marks",
+   "cat": "events",
+   "size": "tall"
+  },
+  {
+   "file": "rb-m4-rear-smoke.jpg",
+   "title": "Smoke screen",
+   "cat": "events"
+  },
+  {
+   "file": "rb-signing.jpg",
+   "title": "Autograph session",
+   "cat": "events"
+  },
+  {
+   "file": "rb-rimac-track.jpg",
+   "title": "Rimac on the circuit",
+   "cat": "automotive",
+   "size": "wide"
+  },
+  {
+   "file": "rb-m4-crowd.jpg",
+   "title": "Drift for the crowd",
+   "cat": "events"
+  },
+  {
+   "file": "rb-rimac-front.jpg",
+   "title": "Rimac up close",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "rb-mazda-smoke.jpg",
+   "title": "Mazda in the smoke",
+   "cat": "events"
+  },
+  {
+   "file": "rb-parade.jpg",
+   "title": "Parade lap",
+   "cat": "events"
+  },
+  {
+   "file": "rb-e30.jpg",
+   "title": "E30 wave",
+   "cat": "events"
+  },
+  {
+   "file": "rb-m4-387.jpg",
+   "title": "#387",
+   "cat": "events"
+  },
+  {
+   "file": "rb-rimac-crest.jpg",
+   "title": "The R",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "rb-mazda-front-crowd.jpg",
+   "title": "Head-on",
+   "cat": "events"
+  },
+  {
+   "file": "rb-m4-paddock.jpg",
+   "title": "In the paddock",
+   "cat": "events"
+  },
+  {
+   "file": "rb-mazda-paddock.jpg",
+   "title": "Waiting to run",
+   "cat": "events"
+  },
+  {
+   "file": "rb-m4-smoke-side.jpg",
+   "title": "Full lock",
+   "cat": "events"
+  },
+  {
+   "file": "rb-mazda-side.jpg",
+   "title": "Fans on the barrier",
+   "cat": "events"
+  },
+  {
+   "file": "rb-m4-387-crowd.jpg",
+   "title": "Sideways past the crowd",
+   "cat": "events"
+  },
+  {
+   "file": "rb-signing-2.jpg",
+   "title": "Signed",
+   "cat": "events"
+  },
+  {
+   "file": "live-cross-beams.jpg",
+   "title": "Crossed beams",
+   "cat": "events",
+   "size": "wide"
+  },
+  {
+   "file": "live-piano.jpg",
+   "title": "One spotlight",
+   "cat": "events",
+   "size": "tall"
+  },
+  {
+   "file": "live-arms.jpg",
+   "title": "Arms wide",
+   "cat": "events",
+   "size": "tall"
+  },
+  {
+   "file": "live-duo-bw.jpg",
+   "title": "Face to face",
+   "cat": "events",
+   "size": "wide"
+  },
+  {
+   "file": "live-sax.jpg",
+   "title": "Sax in the haze",
+   "cat": "events",
+   "size": "tall"
+  },
+  {
+   "file": "live-amber.jpg",
+   "title": "Amber",
+   "cat": "events",
+   "size": "tall"
+  },
+  {
+   "file": "live-beams-white.jpg",
+   "title": "White beams",
+   "cat": "events",
+   "size": "wide"
+  },
+  {
+   "file": "live-sax-bw.jpg",
+   "title": "Sax, black and white",
+   "cat": "events",
+   "size": "tall"
+  },
+  {
+   "file": "live-green.jpg",
+   "title": "Green",
+   "cat": "events",
+   "size": "tall"
+  },
+  {
+   "file": "live-teal.jpg",
+   "title": "Teal silhouette",
+   "cat": "events",
+   "size": "tall"
+  },
+  {
+   "file": "rhfs-glitch.jpg",
+   "title": "56th Review of Croatian Film",
+   "cat": "events",
+   "size": "wide"
+  },
+  {
+   "file": "rhfs-awards-pink.jpg",
+   "title": "The awards",
+   "cat": "events"
+  },
+  {
+   "file": "rhfs-closing.jpg",
+   "title": "Closing ceremony",
+   "cat": "events"
+  },
+  {
+   "file": "rhfs-qa.jpg",
+   "title": "Q&A",
+   "cat": "events"
+  },
+  {
+   "file": "rhfs-program.jpg",
+   "title": "Rate the films",
+   "cat": "events"
+  },
+  {
+   "file": "rhfs-award.jpg",
+   "title": "The star",
+   "cat": "events"
+  },
+  {
+   "file": "rhfs-screen.jpg",
+   "title": "Lights down",
+   "cat": "events",
+   "size": "wide"
+  },
+  {
+   "file": "folk-kolo.jpg",
+   "title": "Kolo, arms linked",
+   "cat": "events",
+   "size": "wide"
+  },
+  {
+   "file": "car-tail-blue.jpg",
+   "title": "Red and blue",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "car-garage.jpg",
+   "title": "Garage session",
+   "cat": "automotive"
+  },
+  {
+   "file": "folk-violinist.jpg",
+   "title": "The violinist",
+   "cat": "events",
+   "exif": "ISO 100 · 1/250 · f/4.5 · 168mm"
+  },
+  {
+   "file": "car-lamp.jpg",
+   "title": "Under the street lamp",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "folk-ribbons.jpg",
+   "title": "Red ribbons",
+   "cat": "events",
+   "size": "tall"
+  },
+  {
+   "file": "car-headlight.jpg",
+   "title": "Headlight",
+   "cat": "automotive"
+  },
+  {
+   "file": "folk-jump.jpg",
+   "title": "Mid-air",
+   "cat": "events",
+   "size": "wide"
+  },
+  {
+   "file": "car-side.jpg",
+   "title": "Side light",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "folk-duo.jpg",
+   "title": "Before the stage",
+   "cat": "events"
+  },
+  {
+   "file": "car-tail-dark.jpg",
+   "title": "Out of the dark",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "folk-light.jpg",
+   "title": "One beam of light",
+   "cat": "events",
+   "size": "tall"
+  },
+  {
+   "file": "car-fender.jpg",
+   "title": "Fender line",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "folk-braid-violin.jpg",
+   "title": "Braid and bow",
+   "cat": "events"
+  },
+  {
+   "file": "car-tail-garage.jpg",
+   "title": "Taillight",
+   "cat": "automotive",
+   "size": "tall"
+  },
+  {
+   "file": "folk-two-men.jpg",
+   "title": "Golden hour, stone wall",
+   "cat": "events"
+  },
+  {
+   "file": "folk-kiss.jpg",
+   "title": "The bouquet",
+   "cat": "events"
+  },
+  {
+   "file": "folk-vest.jpg",
+   "title": "Embroidery detail",
+   "cat": "events"
+  },
+  {
+   "file": "folk-steps.jpg",
+   "title": "Steps on stage",
+   "cat": "events",
+   "size": "wide"
+  },
+  {
+   "file": "folk-hat.jpg",
+   "title": "Feather and hat",
+   "cat": "events"
+  },
+  {
+   "file": "folk-tamburica.jpg",
+   "title": "Tamburica",
+   "cat": "events"
+  },
+  {
+   "file": "folk-four.jpg",
+   "title": "Four costumes",
+   "cat": "events"
+  },
+  {
+   "file": "folk-reader.jpg",
+   "title": "The narrator",
+   "cat": "events"
+  },
+  {
+   "file": "folk-violins.jpg",
+   "title": "Three violins",
+   "cat": "events",
+   "size": "wide"
+  },
+  {
+   "file": "folk-hands.jpg",
+   "title": "Getting ready",
+   "cat": "events"
+  },
+  {
+   "file": "folk-basket.jpg",
+   "title": "Lace and a basket",
+   "cat": "events"
+  },
+  {
+   "file": "folk-bouquet.jpg",
+   "title": "Thank you",
+   "cat": "events"
+  },
+  {
+   "file": "folk-bread.jpg",
+   "title": "After the show",
+   "cat": "events"
+  },
+  {
+   "file": "fire-crew.jpg",
+   "title": "The crew",
+   "cat": "people",
+   "size": "wide"
+  },
+  {
+   "file": "fire-hose-run.jpg",
+   "title": "Laying the line",
+   "cat": "people",
+   "size": "tall"
+  },
+  {
+   "file": "fire-portrait.jpg",
+   "title": "Between calls",
+   "cat": "people"
+  },
+  {
+   "file": "fire-dark-corridor.jpg",
+   "title": "Into the dark",
+   "cat": "people",
+   "size": "tall"
+  },
+  {
+   "file": "fire-mask.jpg",
+   "title": "Mask on",
+   "cat": "people"
+  },
+  {
+   "file": "fire-ladder.jpg",
+   "title": "Up the ladder",
+   "cat": "people",
+   "size": "wide"
+  },
+  {
+   "file": "fire-helmet-26.jpg",
+   "title": "Helmet 26",
+   "cat": "people",
+   "size": "tall"
+  },
+  {
+   "file": "fire-jacket-back.jpg",
+   "title": "Vatrogasna postrojba Zagreb",
+   "cat": "people"
+  },
+  {
+   "file": "fire-helmet-walk.jpg",
+   "title": "Hose in hand",
+   "cat": "people"
+  },
+  {
+   "file": "fire-garage-door.jpg",
+   "title": "Ready at the door",
+   "cat": "people",
+   "size": "tall"
+  },
+  {
+   "file": "fire-hose-rack.jpg",
+   "title": "Checking the truck",
+   "cat": "people",
+   "size": "tall"
+  },
+  {
+   "file": "fire-jacket-hang.jpg",
+   "title": "The jacket",
+   "cat": "people"
+  },
+  {
+   "file": "bts-boom-scene.jpg",
+   "title": "I nebo i noć su tvoje, rolling",
+   "cat": "bts",
+   "size": "wide"
+  },
+  {
+   "file": "bts-sunset-hug.jpg",
+   "title": "Golden hour on set",
+   "cat": "bts",
+   "size": "wide"
+  },
+  {
+   "file": "bts-operator-pose.jpg",
+   "title": "The camera operator",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-slate-hands.jpg",
+   "title": "Scene 7, take 1",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-tongue.jpg",
+   "title": "Between takes",
+   "cat": "bts",
+   "size": "wide"
+  },
+  {
+   "file": "bts-makeup.jpg",
+   "title": "Hair and makeup",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-crew-walk.jpg",
+   "title": "Walking shot",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-kitchen.jpg",
+   "title": "Kitchen light",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-boom-face.jpg",
+   "title": "Sound department",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-shoulder.jpg",
+   "title": "Hand on the shoulder",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-operator-road.jpg",
+   "title": "Over the shoulder",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-nap.jpg",
+   "title": "Five-minute break",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-hands-up.jpg",
+   "title": "Rehearsal",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-slate-window.jpg",
+   "title": "Slate by the window",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-actor-operator.jpg",
+   "title": "Fixing the hair",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-monitor.jpg",
+   "title": "Watching the monitor",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-hair-car.jpg",
+   "title": "Waiting for the light",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-script.jpg",
+   "title": "Storyboard check",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-prop.jpg",
+   "title": "Props",
+   "cat": "bts"
+  },
+  {
+   "file": "bts-mirror.jpg",
+   "title": "Mirror check",
+   "cat": "bts"
+  }
+ ],
+ "i18n": {
+  "hr": {
+   "nav.method": "Metoda",
+   "nav.work": "Radovi",
+   "nav.about": "O meni",
+   "nav.cv": "CV",
+   "nav.contact": "Kontakt",
+   "nav.book": "Javi mi se",
+   "hero.lead": "Automotive i event fotografija, Inka Vuković. Svjetlo na karoseriji, buka u publici i onaj jedan kadar koji drži cijelu noć.",
+   "hero.avail": "Slobodna za snimanja",
+   "hero.work": "Pogledaj radove",
+   "hero.how": "Kako snimam",
+   "hero.scroll": "Skrolaj kroz objektiv",
+   "method.eyebrow": "Primjer",
+   "method.h": "Kako se fotografira brzina?",
+   "method.intro": "Mobitel vidi auto. Ja prije okidanja tražim četiri stvari: mjesto, svjetlo, trenutak i obradu. Prođi kroz jedno pravo snimanje.",
+   "method.sub": "Jedno snimanje, četiri koraka",
+   "dash.h": "Instrument ploča",
+   "dash.intro": "Kratki pregled portfolija, očitan kao s ploče u autu.",
+   "g.frames": "fotki u portfoliju",
+   "g.series": "serija",
+   "g.years": "godina iza kamere",
+   "g.events": "akreditirana eventa",
+   "ch.auto.k": "Noćna snimanja u Zagrebu",
+   "ch.auto.p": "Noćna snimanja po Zagrebu: podzemne garaže, kovane ograde i ulične lampe. Čisti, tamni kadrovi u kojima svjetlo na autu govori sve.",
+   "ch.auto.go": "Automotive radovi",
+   "ch.ev.h": "Eventi",
+   "ch.ev.k": "Motorsport, festivali, film",
+   "ch.ev.p": "Akreditirano snimanje na Red Bull Showrunu, folklornim festivalima i filmskim događanjima. Dim, brzina i trenutak kad publika reagira.",
+   "ch.ev.go": "Event radovi",
+   "series.h": "Serije",
+   "work.h": "Odabrani radovi",
+   "f.all": "Sve",
+   "f.auto": "Automotive",
+   "f.events": "Eventi",
+   "f.people": "Ljudi",
+   "f.bts": "Filmski setovi",
+   "about.h": "O meni",
+   "about.lead": "Danju studiram kibernetičku sigurnost, a ostatak dana provodim iza kamere.",
+   "about.p1": "Fotografiram aute i evente u Zagrebu. Volim čist, taman izgled: svjetlo na karoseriji, odsjaje, detalje pokraj kojih ljudi prolaze i publiku koja daje eventu život. Snimala sam kao akreditirani medij na Red Bull Showrunu Zagreb i pratila Reviju hrvatskog filmskog stvaralaštva.",
+   "about.p2": "Sve je počelo u Kino klubu Ogulin, gdje sam kroz pet godina od asistentice kamere postala fotografkinja kluba, snimala filmske setove i dokumentarce.",
+   "spec.body": "Tijelo",
+   "spec.lens": "Objektiv",
+   "spec.edit": "Obrada",
+   "spec.base": "Baza",
+   "cv.exp": "Iskustvo",
+   "cv.edu": "Obrazovanje",
+   "cv.rec": "Priznanja",
+   "cv.comm": "Zajednica",
+   "cv.skills": "Vještine",
+   "cv.rimac.t": "Pripravnica u upravljanju programima",
+   "cv.rimac.p": "Automotive programi za Porsche, BMW i Mercedes-AMG. Praćenje rokova, rizika i akcija u Jiri i Excelu, izvještaji za upravu i Q-Gate materijali te predmontaža komponenti na proizvodnoj liniji.",
+   "cv.rb.t": "Akreditirana fotografkinja",
+   "cv.mik.t": "Web administratorica",
+   "cv.mik.p": "Vodila službenu web stranicu, popise proizvoda, tehničke specifikacije i velike baze proizvoda.",
+   "cv.kko.t": "Fotografkinja",
+   "cv.kko.p": "Prva asistentica kamere na nagrađenom kratkom filmu \"Bezbolnim palicama\"; BTS za \"I nebo i noć su tvoje\".",
+   "cv.game.t": "Organizatorica gaming evenata",
+   "cv.game.p": "Postavljala i vodila gaming i VR kutke, opremu i timove volontera.",
+   "cv.bsc": "Prijediplomski studij kibernetičke sigurnosti",
+   "cv.tech": "Tehničarka za računalstvo",
+   "cv.tech.p": "Učenica generacije. Završni rad: mrežni RAID 5 poslužitelj na Raspberry Pi 5.",
+   "cv.cpa.at": "Stipendija",
+   "cv.rhfs.t": "56. Revija hrvatskog filmskog stvaralaštva",
+   "cv.rhfs.at": "Fotografkinja eventa, Hrvatski filmski savez",
+   "cv.comm.p": "Inicijatorica Kluba kibernetičke sigurnosti Algebra Bernays · članica Studentskog zbora i studentska pravobraniteljica",
+   "cv.lang": "Hrvatski (materinji) · engleski (tečno)",
+   "contact.h": "Ajmo nešto snimiti.",
+   "footer": "Sve fotke su moje; pitaj prije korištenja.",
+   "view": "Pogledaj seriju",
+   "step": "KORAK {i} OD 4 · {n} OD 4 POGLEDANO",
+   "ticker": "AUTOMOTIVE ◆ EVENTI ◆ MOTORSPORT ◆ NOĆNA SNIMANJA ◆ SLOBODNA ZA SNIMANJA U ZAGREBU ◆ ",
+   "contact.intro": "Za snimanja, suradnje ili samo pitanje, piši mi na Instagramu ili pošalji e-mail.",
+   "ig.port.k": "Portfolio profil",
+   "ig.port.p": "Automotive, eventi i nove serije. Najbolje mjesto za dogovor snimanja.",
+   "ig.priv.k": "Privatni profil",
+   "ig.priv.p": "Ja iza kamere, filmski setovi i sve između.",
+   "ig.mail.k": "E-mail",
+   "ig.mail.p": "Za datume, ponude i zahtjeve za akreditaciju.",
+   "ig.mail.b": "Pošalji e-mail",
+   "ig.dm": "Pošalji poruku",
+   "ig.view": "Pogledaj profil",
+   "cv.acc": "Akreditacije",
+   "cv.acc.media": "Akreditirana medijska fotografkinja",
+   "cv.acc.photo": "Akreditirana fotografkinja",
+   "cv.kolo.t": "Smotra izvornog folklora \"Igra kolo\"",
+   "cv.kolo.at": "Fotografkinja smotre, Ogulin · pet izdanja",
+   "cv.proj": "Projekti",
+   "cv.pj.night": "Noćna automotive serija",
+   "cv.pj.a3": "Snimanje za klijenta",
+   "cv.pj.amg": "Noćno snimanje, detalji i svjetlo",
+   "cv.pj.ctc": "Fotografiranje car meeta",
+   "cv.pj.rb": "F1 i drift show, akreditirani medij",
+   "cv.pj.live": "Koncert, scensko svjetlo i dim",
+   "cv.pj.kolo": "Smotra folklora, Ogulin",
+   "cv.pj.rhfs": "Festival i dodjela nagrada",
+   "cv.pj.fire": "Dokumentarni portreti, Kino klub Ogulin",
+   "cv.pj.nebo": "Iza kamere na setu",
+   "cv.pj.bez": "Prva asistentica kamere, nagrađeni kratki film",
+   "cv.pj.asa": "Supercar tura, akreditirana fotografkinja"
+  }
+ }
+}
